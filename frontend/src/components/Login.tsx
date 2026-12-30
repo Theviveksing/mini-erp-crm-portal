@@ -126,7 +126,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
             <Building2 size={28} />
           </div>
           <h2 style={{ fontSize: '1.5rem', fontWeight: 700, letterSpacing: '-0.02em', color: 'var(--text-main)' }}>
-            Mybusiness
+            minicrm
           </h2>
           <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem', marginTop: '0.25rem' }}>
             {authMode === 'signin' ? 'Welcome back! Sign in to access your dashboard.' : 'Create a new employee user account.'}
@@ -315,7 +315,7 @@ export const Login: React.FC<LoginProps> = ({ onLoginSuccess }) => {
               style={{ width: '100%', padding: '0.65rem 1rem', fontSize: '0.9rem', fontWeight: 600 }}
               disabled={isLoading}
             >
-              {isLoading ? 'Authenticating...' : 'Sign In to Mybusiness'}
+              {isLoading ? 'Authenticating...' : 'Sign In to minicrm'}
             </button>
           </form>
         ) : (

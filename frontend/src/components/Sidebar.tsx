@@ -85,7 +85,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
           <Database size={20} />
         </div>
         <div className="sidebar-logo">
-          Mybusiness
+          minicrm
         </div>
       </div>
 
